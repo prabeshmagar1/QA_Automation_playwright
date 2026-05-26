@@ -1,0 +1,21 @@
+Must Know Automation Terms For Every QA
+Naeem Malik
+Naeem Malik
+
+Follow
+4 min read
+·
+Sep 2, 2025
+
+
+
+Press enter or click to view image in full size
+
+Key Test Automation Terms for QA and Software Teams
+Software testing often feels like walking into a room where everyone is speaking a secret language. Words like regression, frameworks, or CI/CD get tossed around, and you’re left nodding politely. If you’ve been there, you’re not alone. The good news? Once you crack the code, it all starts to make sense.
+
+This post breaks down the essential building blocks of software quality assurance (SQA) in a simple, human way — no jargon overload, just clear explanations.
+
+
+Press enter or click to view image in full size
+Test Plan — SQA, Test Automation

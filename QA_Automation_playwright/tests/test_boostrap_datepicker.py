@@ -18,3 +18,26 @@ def test_bootstrap_datepiker(page: Page):
     target_year = "2028"
     target_month = "december".lower()
     target_day = "1"
+
+
+    # CALLING THE MAIN FUNCTION
+    boostrap_datepicker(page,target_year=target_year, target_month=target_month, target_day=target_day)
+    logger.info("Function is called successfully")
+
+
+
+def boostrap_datepicker(page: Page, target_year,target_month,target_day):
+ try:
+
+        page.wait_for_timeout(5000)
+        start_date = page.locator("#start-date")
+        start_date.scroll_into_view_if_needed()
+        start_date.click()
+        expect(start_date).to_be_visible()
+        values  = start_date.input_value()
+        print("Start date is", values)
+
+
+ except Exception as e:
+     raise
+
